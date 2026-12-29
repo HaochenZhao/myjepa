@@ -1,0 +1,16 @@
+.venv*/
+.uv-cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.log
+MUJOCO_LOG.TXT
+runs/
+*.mp4
+*.partial
+.DS_Store
+.env
+.env.*

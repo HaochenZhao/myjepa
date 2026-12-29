@@ -1,0 +1,41 @@
+{
+  "tasks": {
+    "jepa": {
+      "successes": 500,
+      "n": 500,
+      "rate": 1.0,
+      "lower": 0.9908319448927676,
+      "errors": {}
+    },
+    "cube": {
+      "successes": 500,
+      "n": 500,
+      "rate": 1.0,
+      "lower": 0.9908319448927676,
+      "errors": {}
+    },
+    "marker": {
+      "successes": 500,
+      "n": 500,
+      "rate": 1.0,
+      "lower": 0.9908319448927676,
+      "errors": {}
+    },
+    "buds": {
+      "successes": 500,
+      "n": 500,
+      "rate": 1.0,
+      "lower": 0.9908319448927676,
+      "errors": {}
+    },
+    "push": {
+      "successes": 500,
+      "n": 500,
+      "rate": 1.0,
+      "lower": 0.9908319448927676,
+      "errors": {}
+    }
+  },
+  "seconds": 18.381847315002233,
+  "results": "a1ab275a4fa5a472c81ef94f71a7e3f5aa68218703ac36defea3759d9e211995"
+}

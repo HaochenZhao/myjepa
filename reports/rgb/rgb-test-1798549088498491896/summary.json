@@ -1,0 +1,75 @@
+{
+  "tasks": {
+    "jepa": {
+      "successes": 4995,
+      "n": 5000,
+      "rate": 0.999,
+      "lower": 0.9973804284067811,
+      "errors": {
+        "joint6": 3,
+        "no lift": 5,
+        "one hand": 3,
+        "orientation": 5,
+        "position": 5,
+        "arm collision": 2,
+        "arm0_2:arm1_2": 1,
+        "arm1_2:arm0_2": 1,
+        "not withdrawn": 3,
+        "w0:w1": 1,
+        "w1:w0": 1
+      }
+    },
+    "cube": {
+      "successes": 5000,
+      "n": 5000,
+      "rate": 1.0,
+      "lower": 0.9990793899844618,
+      "errors": {}
+    },
+    "marker": {
+      "successes": 4999,
+      "n": 5000,
+      "rate": 0.9998,
+      "lower": 0.9986730779253987,
+      "errors": {
+        "joint6": 1,
+        "no lift": 1,
+        "orientation": 1,
+        "position": 1
+      }
+    },
+    "buds": {
+      "successes": 4999,
+      "n": 5000,
+      "rate": 0.9998,
+      "lower": 0.9986730779253987,
+      "errors": {
+        "hinge": 1,
+        "joint6": 1,
+        "no lid contact": 1,
+        "position": 1
+      }
+    },
+    "push": {
+      "successes": 4987,
+      "n": 5000,
+      "rate": 0.9974,
+      "lower": 0.9951775534871076,
+      "errors": {
+        "joint6": 6,
+        "no lift": 8,
+        "one hand": 6,
+        "orientation": 8,
+        "position": 8,
+        "timeout": 5,
+        "missed push": 1,
+        "arm collision": 2,
+        "arm0_2:arm1_2": 2,
+        "arm1_2:arm0_2": 2,
+        "not withdrawn": 3
+      }
+    }
+  },
+  "seconds": 133.41517486888915,
+  "results": "1143eb85fd505a45de660f2b85e625a3d2a1336c8e579b698e0ac262f887f39f"
+}
