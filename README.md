@@ -4,6 +4,10 @@
 
 Five simulated manipulation tasks, one **4,335-byte RGB-only heuristic policy**. CPU MuJoCo, no demonstrations, neural networks or gradient descent. The development loop changes Python rules based on randomized simulation failures, not weights.
 
+[![Five successful task rollouts side by side](media/five-tasks.jpg)](media/five-tasks.mp4)
+
+[Watch the five tasks together](media/five-tasks.mp4) · [Download MP4](https://raw.githubusercontent.com/HaochenZhao/myjepa/main/media/five-tasks.mp4) · 14 seconds. External views of trial 0 from each held-out task, retimed to finish together. Each panel shows its own simulation clock.
+
 An independent experiment inspired by [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/) and [Jiayi Weng's challenge](https://x.com/Trinkle23897/status/2137792253796175998). This is a custom, marked workcell, not an official benchmark or a hardware result.
 
 ## Held-out results
@@ -47,6 +51,13 @@ python -m rgb.film "$TEST" --task push --index 0 --video
 ```
 
 The audit rebuilds every configuration and checks source hashes, splits and counts. Offline replay reproduces the policy command digest from the saved RGB frames without importing MuJoCo. Camera waits, IK and motor control are downstream of that digest.
+
+To recreate just the five clips, replay the first trial of the published test root. Use the printed directory in the second command. The [montage script](rgb/showcase.py) verifies each result and stops on failure instead of substituting another trial.
+
+```sh
+python -m rgb.evaluate test -n 1 -j 5 --root 164517766511145820009721750730625900042
+python -m rgb.showcase runs/rgb-test-REPLACE_ME --samples 16 --threads 4
+```
 
 ## What the policy sees
 

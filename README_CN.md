@@ -4,6 +4,10 @@
 
 用一套 **4,335 字节的纯 RGB 启发式策略**完成五项机器人操作。全部使用 CPU MuJoCo，无示教、无神经网络、无梯度下降。开发时由 coding agent 根据随机仿真的错误修改 Python 规则，不训练权重。
 
+[![五项任务同步成功回放](media/five-tasks.jpg)](media/five-tasks.mp4)
+
+[观看五联屏演示](media/five-tasks.mp4) · [下载 MP4](https://raw.githubusercontent.com/HaochenZhao/myjepa/main/media/five-tasks.mp4) · 14 秒。每栏取自对应留出任务的第 0 回合，展示视角独立于策略输入。各栏按自己的仿真时钟变速播放，同时结束。
+
 实验参考 [INTACT-Zero](https://roboparty.github.io/INTACT-Zero/) 和 [Jiayi Weng 的挑战](https://x.com/Trinkle23897/status/2137792253796175998)。这是自建、带可见标记的仿真工作区，不是官方测评或真机成绩。
 
 ## 独立测试
@@ -47,6 +51,13 @@ python -m rgb.film "$TEST" --task push --index 0 --video
 ```
 
 审计脚本重建每个回合并检查代码哈希、训练测试互斥和统计结果。离线重放只读保存的 RGB 图和任务指令，不导入 MuJoCo，核对策略指令哈希；相机等待、逆解和底层伺服不在该哈希内。
+
+只复现视频时，可用公开测试根种子重放每项的首个回合，再将实际目录填入第二条命令。[五联屏脚本](rgb/showcase.py)会逐条对照评测记录，若任一任务失败则停止，不替换样本。
+
+```sh
+python -m rgb.evaluate test -n 1 -j 5 --root 164517766511145820009721750730625900042
+python -m rgb.showcase runs/rgb-test-REPLACE_ME --samples 16 --threads 4
+```
 
 ## 能力边界
 
